@@ -1,0 +1,121 @@
+delivery_id,area,pickup_location,drop_location,delivery_method,rider_name,item,pickup_date,pickup_time,first_estimate_minutes,expected_delivery_time,delivery_status,actual_delivery_datetime,delay_minutes,notes_reason,data_source
+D018,Ramachandrapuram Town,College Gate Shop,Canteen,Bicycle,Kiran,Lunch Box,2026-12-15,09:32,30,10:02,Completed,2026-12-15 10:02,0,On time,Invented / Synthetic
+D005,Hostel Zone,Girls Hostel Block B,Boys Hostel,Bicycle,Divya,Medicine,2026-12-15,09:46,25,10:11,Unfinished,,,Rider still on way,Invented / Synthetic
+D010,Ramachandrapuram Town,Market Street,Library,Scooter,Suresh,Snacks,2026-12-15,09:48,10,09:58,Completed,2026-12-15 09:58,0,On time,Invented / Synthetic
+D020,Hostel Zone,Girls Hostel Block B,Girls Hostel,Bicycle,Kiran,Lunch Box,2026-12-15,10:02,35,10:37,Completed,2026-12-15 10:34,-3,On time,Invented / Synthetic
+D014,Hostel Zone,Girls Hostel Block B,Boys Hostel,Scooter,Kiran,Project File,2026-12-15,10:54,20,11:14,Unfinished,,,Customer not answering phone,Invented / Synthetic
+D029,Ramachandrapuram Town,Station Road,Girls Hostel,Scooter,Manoj,Medicine,2026-12-15,11:17,20,11:37,Completed,2026-12-15 11:34,-3,On time,Invented / Synthetic
+D077,Hostel Zone,Library Gate,Boys Hostel,Scooter,Kiran,Medicine,2026-12-15,12:12,20,12:32,Completed,2026-12-15 12:37,5,On time,Invented / Synthetic
+D098,Hostel Zone,Admin Block,Canteen,Bicycle,Anil,Snacks,2026-12-15,13:00,25,13:25,Completed,2026-12-15 13:27,2,On time,Invented / Synthetic
+D087,Hostel Zone,Library Gate,Girls Hostel,Bicycle,Kiran,Lunch Box,2026-12-15,14:32,20,14:52,Completed,2026-12-15 14:54,2,On time,Invented / Synthetic
+D017,Ramachandrapuram Town,Station Road,Girls Hostel,Bicycle,Ravi,Biryani Parcel,2026-12-15,14:46,20,15:06,Completed,2026-12-15 15:06,0,On time,Invented / Synthetic
+D049,Hostel Zone,Admin Block,Library,Scooter,Kiran,Stationery Kit,2026-12-15,15:00,20,15:20,Unfinished,,,Customer not answering phone,Invented / Synthetic
+D110,Ramachandrapuram Town,Main Road Shop,Classroom Block,Scooter,Manoj,Mobile Charger,2026-12-15,16:00,20,16:20,Unfinished,,,Customer not answering phone,Invented / Synthetic
+D057,Hostel Zone,Girls Hostel Block B,Canteen,Scooter,Anil,Lunch Box,2026-12-15,16:23,20,16:43,Completed,2026-12-15 16:48,5,On time,Invented / Synthetic
+D097,Hostel Zone,Girls Hostel Block B,Boys Hostel,Bicycle,Ravi,Medicine,2026-12-15,16:55,30,17:25,Completed,2026-12-15 17:22,-3,On time,Invented / Synthetic
+D038,Ramachandrapuram Town,College Gate Shop,Library,Scooter,Priya,Biryani Parcel,2026-12-15,17:52,15,18:07,Completed,2026-12-15 18:04,-3,On time,Invented / Synthetic
+D103,Ramachandrapuram Town,Station Road,Classroom Block,Bicycle,Ravi,Cool Drink Crate,2026-12-16,09:15,30,09:45,Unfinished,,,Rider still on way,Invented / Synthetic
+D079,Hostel Zone,Girls Hostel Block B,Canteen,Bicycle,Manoj,Lunch Box,2026-12-16,10:56,35,11:31,Cancelled,,,Rider vehicle puncture,Invented / Synthetic
+D063,Hostel Zone,Girls Hostel Block B,Girls Hostel,Scooter,Arun,Medicine,2026-12-16,11:03,15,11:18,Completed,2026-12-16 11:38,20,Rain,Invented / Synthetic
+D054,Ramachandrapuram Town,Market Street,Classroom Block,Bicycle,Priya,Cool Drink Crate,2026-12-16,11:09,35,11:44,Completed,2026-12-16 11:56,12,Rain,Invented / Synthetic
+D067,Ramachandrapuram Town,Main Road Shop,Library,Bicycle,Divya,Project File,2026-12-16,11:32,30,12:02,Completed,2026-12-16 12:02,0,On time,Invented / Synthetic
+D022,Ramachandrapuram Town,Market Street,Boys Hostel,Bicycle,Anil,Snacks,2026-12-16,11:50,35,12:25,Completed,2026-12-16 12:25,0,On time,Invented / Synthetic
+D088,Hostel Zone,Admin Block,Girls Hostel,Bicycle,Arun,Project File,2026-12-16,11:59,20,12:19,Completed,2026-12-16 12:24,5,On time,Invented / Synthetic
+D095,Hostel Zone,College Canteen,Boys Hostel,Bicycle,Divya,Notebook,2026-12-16,12:51,35,13:26,Cancelled,,,Rider vehicle puncture,Invented / Synthetic
+D002,Ramachandrapuram Town,Bus Stand Store,Canteen,Bicycle,Manoj,Notebook,2026-12-16,12:58,20,13:18,Completed,2026-12-16 13:38,20,Wrong hostel block,Invented / Synthetic
+D009,Ramachandrapuram Town,Station Road,Canteen,Scooter,Priya,Printout Notes,2026-12-16,13:12,20,13:32,Completed,2026-12-16 13:37,5,On time,Invented / Synthetic
+D031,Ramachandrapuram Town,Station Road,Boys Hostel,Scooter,Suresh,Biryani Parcel,2026-12-16,13:28,15,13:43,Completed,2026-12-16 13:55,12,Wrong hostel block,Invented / Synthetic
+D030,Ramachandrapuram Town,Main Road Shop,Canteen,Scooter,Manoj,Notebook,2026-12-16,13:30,25,13:55,Completed,2026-12-16 13:52,-3,On time,Invented / Synthetic
+D069,Ramachandrapuram Town,Station Road,Boys Hostel,Bicycle,Anil,Notebook,2026-12-16,13:30,20,13:50,Completed,2026-12-16 13:50,0,On time,Invented / Synthetic
+D086,Ramachandrapuram Town,Main Road Shop,Boys Hostel,Bicycle,Arun,Cool Drink Crate,2026-12-16,13:54,25,14:19,Completed,2026-12-16 14:24,5,On time,Invented / Synthetic
+D064,Hostel Zone,Boys Hostel Block A,Library,Bicycle,Anil,Medicine,2026-12-16,14:03,25,14:28,Completed,2026-12-16 14:30,2,On time,Invented / Synthetic
+D042,Hostel Zone,Boys Hostel Block A,Boys Hostel,Bicycle,Kiran,Stationery Kit,2026-12-16,14:17,25,14:42,Unfinished,,,Rider still on way,Invented / Synthetic
+D006,Hostel Zone,Boys Hostel Block A,Library,Scooter,Anil,Lunch Box,2026-12-16,15:19,20,15:39,Completed,2026-12-16 15:41,2,On time,Invented / Synthetic
+D025,Ramachandrapuram Town,Bus Stand Store,Library,Bicycle,Ravi,Project File,2026-12-16,15:53,20,16:13,Cancelled,,,Rider vehicle puncture,Invented / Synthetic
+D104,Hostel Zone,Library Gate,Classroom Block,Bicycle,Suresh,Stationery Kit,2026-12-16,16:11,20,16:31,Completed,2026-12-16 16:36,5,On time,Invented / Synthetic
+D012,Hostel Zone,College Canteen,Library,Scooter,Anil,Lunch Box,2026-12-16,16:44,10,16:54,Cancelled,,,Rider vehicle puncture,Invented / Synthetic
+D052,Hostel Zone,College Canteen,Canteen,Scooter,Manoj,Biryani Parcel,2026-12-16,16:45,20,17:05,Completed,2026-12-16 17:10,5,On time,Invented / Synthetic
+D019,Ramachandrapuram Town,Market Street,Classroom Block,Scooter,Divya,Snacks,2026-12-16,17:04,25,17:29,Completed,2026-12-16 17:26,-3,On time,Invented / Synthetic
+D111,Ramachandrapuram Town,Station Road,Classroom Block,Bicycle,Suresh,Medicine,2026-12-16,17:13,25,17:38,Unfinished,,,Customer not answering phone,Invented / Synthetic
+D041,Hostel Zone,Girls Hostel Block B,Boys Hostel,Scooter,Manoj,Lunch Box,2026-12-16,17:43,25,18:08,Unfinished,,,"Gate closed, waiting",Invented / Synthetic
+D059,Hostel Zone,Library Gate,Girls Hostel,Scooter,Priya,Medicine,2026-12-17,09:29,25,09:54,Unfinished,,,Rider still on way,Invented / Synthetic
+D024,Ramachandrapuram Town,Main Road Shop,Library,Bicycle,Suresh,Cool Drink Crate,2026-12-17,09:58,20,10:18,Completed,2026-12-17 10:30,12,Rain,Invented / Synthetic
+D028,Hostel Zone,Library Gate,Library,Bicycle,Manoj,Project File,2026-12-17,10:10,25,10:35,Completed,2026-12-17 10:35,0,On time,Invented / Synthetic
+D047,Hostel Zone,Girls Hostel Block B,Girls Hostel,Scooter,Suresh,Snacks,2026-12-17,10:22,15,10:37,Completed,2026-12-17 10:42,5,On time,Invented / Synthetic
+D055,Ramachandrapuram Town,Market Street,Canteen,Bicycle,Kiran,Biryani Parcel,2026-12-17,10:50,20,11:10,Cancelled,,,Rider vehicle puncture,Invented / Synthetic
+D056,Ramachandrapuram Town,College Gate Shop,Boys Hostel,Bicycle,Priya,Notebook,2026-12-17,11:03,20,11:23,Completed,2026-12-17 11:28,5,On time,Invented / Synthetic
+D032,Ramachandrapuram Town,College Gate Shop,Boys Hostel,Bicycle,Priya,Printout Notes,2026-12-17,11:31,35,12:06,Completed,2026-12-17 12:08,2,On time,Invented / Synthetic
+D102,Ramachandrapuram Town,Bus Stand Store,Library,Bicycle,Manoj,Cool Drink Crate,2026-12-17,11:31,20,11:51,Completed,2026-12-17 11:51,0,On time,Invented / Synthetic
+D114,Hostel Zone,Admin Block,Library,Scooter,Suresh,Notebook,2026-12-17,11:41,20,12:01,Completed,2026-12-17 12:03,2,On time,Invented / Synthetic
+D066,Hostel Zone,Boys Hostel Block A,Boys Hostel,Scooter,Divya,Stationery Kit,2026-12-17,12:08,10,12:18,Completed,2026-12-17 12:23,5,On time,Invented / Synthetic
+D092,Ramachandrapuram Town,Station Road,Classroom Block,Scooter,Anil,Biryani Parcel,2026-12-17,12:55,20,13:15,Completed,2026-12-17 13:15,0,On time,Invented / Synthetic
+D101,Ramachandrapuram Town,Main Road Shop,Library,Bicycle,Kiran,Project File,2026-12-17,13:09,25,13:34,Unfinished,,,Rider still on way,Invented / Synthetic
+D001,Ramachandrapuram Town,Station Road,Boys Hostel,Bicycle,Divya,Notebook,2026-12-17,13:10,25,13:35,Completed,2026-12-17 13:32,-3,On time,Invented / Synthetic
+D003,Ramachandrapuram Town,Main Road Shop,Boys Hostel,Scooter,Divya,Biryani Parcel,2026-12-17,13:44,15,13:59,Completed,2026-12-17 14:01,2,On time,Invented / Synthetic
+D035,Ramachandrapuram Town,Market Street,Classroom Block,Scooter,Manoj,Biryani Parcel,2026-12-17,14:12,15,14:27,Completed,2026-12-17 14:47,20,Rain,Invented / Synthetic
+D037,Ramachandrapuram Town,Market Street,Library,Scooter,Kiran,Medicine,2026-12-17,14:21,25,14:46,Completed,2026-12-17 14:58,12,Traffic near Bus Stand,Invented / Synthetic
+D082,Hostel Zone,Girls Hostel Block B,Girls Hostel,Scooter,Divya,Printout Notes,2026-12-17,14:40,25,15:05,Completed,2026-12-17 15:07,2,On time,Invented / Synthetic
+D100,Hostel Zone,Boys Hostel Block A,Canteen,Bicycle,Suresh,Printout Notes,2026-12-17,15:07,20,15:27,Completed,2026-12-17 15:27,0,On time,Invented / Synthetic
+D008,Ramachandrapuram Town,Bus Stand Store,Canteen,Bicycle,Divya,Stationery Kit,2026-12-17,15:50,30,16:20,Completed,2026-12-17 16:32,12,Rider waited at gate,Invented / Synthetic
+D033,Ramachandrapuram Town,Bus Stand Store,Girls Hostel,Bicycle,Divya,Notebook,2026-12-17,15:56,25,16:21,Cancelled,,,Customer cancelled order,Invented / Synthetic
+D023,Ramachandrapuram Town,Bus Stand Store,Girls Hostel,Scooter,Manoj,Printout Notes,2026-12-17,16:45,20,17:05,Completed,2026-12-17 17:25,20,Wrong hostel block,Invented / Synthetic
+D083,Hostel Zone,Library Gate,Boys Hostel,Bicycle,Anil,Lunch Box,2026-12-17,17:04,35,17:39,Completed,2026-12-17 17:59,20,Rain,Invented / Synthetic
+D081,Hostel Zone,College Canteen,Library,Scooter,Arun,Cool Drink Crate,2026-12-17,17:39,20,17:59,Unfinished,,,Customer not answering phone,Invented / Synthetic
+D046,Hostel Zone,Library Gate,Boys Hostel,Bicycle,Manoj,Printout Notes,2026-12-17,17:53,35,18:28,Completed,2026-12-17 18:30,2,On time,Invented / Synthetic
+D119,Hostel Zone,Admin Block,Canteen,Bicycle,Divya,Snacks,2026-12-18,09:19,35,09:54,Cancelled,,,Item out of stock,Invented / Synthetic
+D120,Hostel Zone,College Canteen,Boys Hostel,Bicycle,Divya,Biryani Parcel,2026-12-18,09:21,30,09:51,Completed,2026-12-18 10:03,12,Wrong hostel block,Invented / Synthetic
+D093,Ramachandrapuram Town,College Gate Shop,Classroom Block,Scooter,Divya,Cool Drink Crate,2026-12-18,09:34,20,09:54,Completed,2026-12-18 09:51,-3,On time,Invented / Synthetic
+D109,Hostel Zone,Library Gate,Boys Hostel,Bicycle,Priya,Cool Drink Crate,2026-12-18,10:08,20,10:28,Unfinished,,,Rider still on way,Invented / Synthetic
+D015,Ramachandrapuram Town,Station Road,Girls Hostel,Bicycle,Manoj,Lunch Box,2026-12-18,10:10,25,10:35,Completed,2026-12-18 10:40,5,On time,Invented / Synthetic
+D106,Ramachandrapuram Town,Main Road Shop,Girls Hostel,Scooter,Manoj,Project File,2026-12-18,10:15,10,10:25,Completed,2026-12-18 10:25,0,On time,Invented / Synthetic
+D076,Hostel Zone,Library Gate,Library,Bicycle,Ravi,Lunch Box,2026-12-18,10:30,30,11:00,Completed,2026-12-18 10:57,-3,On time,Invented / Synthetic
+D084,Hostel Zone,Library Gate,Girls Hostel,Bicycle,Suresh,Stationery Kit,2026-12-18,10:42,35,11:17,Completed,2026-12-18 11:17,0,On time,Invented / Synthetic
+D071,Hostel Zone,Girls Hostel Block B,Boys Hostel,Bicycle,Ravi,Cool Drink Crate,2026-12-18,10:57,25,11:22,Completed,2026-12-18 11:24,2,On time,Invented / Synthetic
+D072,Hostel Zone,College Canteen,Library,Scooter,Arun,Stationery Kit,2026-12-18,11:07,25,11:32,Completed,2026-12-18 11:52,20,Wrong hostel block,Invented / Synthetic
+D021,Hostel Zone,Library Gate,Library,Bicycle,Suresh,Notebook,2026-12-18,12:07,30,12:37,Completed,2026-12-18 12:34,-3,On time,Invented / Synthetic
+D043,Ramachandrapuram Town,Bus Stand Store,Boys Hostel,Scooter,Suresh,Snacks,2026-12-18,12:19,25,12:44,Completed,2026-12-18 12:44,0,On time,Invented / Synthetic
+D034,Ramachandrapuram Town,Market Street,Boys Hostel,Scooter,Arun,Printout Notes,2026-12-18,13:14,20,13:34,Completed,2026-12-18 13:54,20,Traffic near Bus Stand,Invented / Synthetic
+D089,Ramachandrapuram Town,Market Street,Classroom Block,Bicycle,Anil,Biryani Parcel,2026-12-18,13:20,35,13:55,Completed,2026-12-18 13:52,-3,On time,Invented / Synthetic
+D027,Ramachandrapuram Town,Main Road Shop,Library,Scooter,Kiran,Lunch Box,2026-12-18,14:23,10,14:33,Completed,2026-12-18 14:45,12,Traffic near Bus Stand,Invented / Synthetic
+D073,Ramachandrapuram Town,Station Road,Library,Bicycle,Ravi,Medicine,2026-12-18,14:30,30,15:00,Completed,2026-12-18 15:00,0,On time,Invented / Synthetic
+D039,Hostel Zone,Girls Hostel Block B,Canteen,Scooter,Divya,Cool Drink Crate,2026-12-18,14:34,25,14:59,Completed,2026-12-18 15:11,12,Rain,Invented / Synthetic
+D075,Hostel Zone,College Canteen,Canteen,Scooter,Arun,Medicine,2026-12-18,14:41,20,15:01,Completed,2026-12-18 15:01,0,On time,Invented / Synthetic
+D108,Hostel Zone,College Canteen,Canteen,Bicycle,Priya,Medicine,2026-12-18,14:47,35,15:22,Completed,2026-12-18 15:42,20,Traffic near Bus Stand,Invented / Synthetic
+D091,Ramachandrapuram Town,Main Road Shop,Canteen,Bicycle,Manoj,Notebook,2026-12-18,15:07,30,15:37,Cancelled,,,Item out of stock,Invented / Synthetic
+D096,Hostel Zone,Boys Hostel Block A,Girls Hostel,Bicycle,Arun,Notebook,2026-12-18,15:17,30,15:47,Completed,2026-12-18 16:07,20,Rider waited at gate,Invented / Synthetic
+D007,Ramachandrapuram Town,Station Road,Girls Hostel,Bicycle,Priya,Notebook,2026-12-18,15:28,30,15:58,Cancelled,,,Rider vehicle puncture,Invented / Synthetic
+D118,Ramachandrapuram Town,Station Road,Library,Bicycle,Priya,Biryani Parcel,2026-12-18,16:20,25,16:45,Completed,2026-12-18 16:57,12,Rain,Invented / Synthetic
+D058,Hostel Zone,Boys Hostel Block A,Classroom Block,Scooter,Arun,Printout Notes,2026-12-18,16:26,20,16:46,Completed,2026-12-18 16:46,0,On time,Invented / Synthetic
+D068,Ramachandrapuram Town,College Gate Shop,Library,Scooter,Ravi,Project File,2026-12-18,16:33,20,16:53,Unfinished,,,Customer not answering phone,Invented / Synthetic
+D061,Ramachandrapuram Town,Market Street,Girls Hostel,Scooter,Manoj,Project File,2026-12-18,16:38,10,16:48,Completed,2026-12-18 16:48,0,On time,Invented / Synthetic
+D080,Hostel Zone,Library Gate,Girls Hostel,Scooter,Anil,Biryani Parcel,2026-12-18,17:03,15,17:18,Completed,2026-12-18 17:18,0,On time,Invented / Synthetic
+D078,Ramachandrapuram Town,Bus Stand Store,Classroom Block,Scooter,Ravi,Lunch Box,2026-12-18,17:16,10,17:26,Completed,2026-12-18 17:46,20,Rain,Invented / Synthetic
+D050,Ramachandrapuram Town,Bus Stand Store,Canteen,Scooter,Anil,Project File,2026-12-18,17:17,10,17:27,Completed,2026-12-18 17:47,20,Wrong hostel block,Invented / Synthetic
+D074,Ramachandrapuram Town,Station Road,Canteen,Bicycle,Arun,Biryani Parcel,2026-12-18,17:51,35,18:26,Cancelled,,,Customer cancelled order,Invented / Synthetic
+D040,Hostel Zone,Admin Block,Library,Scooter,Priya,Stationery Kit,2026-12-19,09:00,20,09:20,Completed,2026-12-19 09:25,5,On time,Invented / Synthetic
+D112,Ramachandrapuram Town,College Gate Shop,Classroom Block,Scooter,Priya,Notebook,2026-12-19,09:26,20,09:46,Completed,2026-12-19 09:48,2,On time,Invented / Synthetic
+D051,Ramachandrapuram Town,Market Street,Girls Hostel,Scooter,Ravi,Medicine,2026-12-19,09:27,10,09:37,Completed,2026-12-19 09:37,0,On time,Invented / Synthetic
+D115,Ramachandrapuram Town,Market Street,Library,Bicycle,Arun,Snacks,2026-12-19,09:50,20,10:10,Completed,2026-12-19 10:30,20,Wrong hostel block,Invented / Synthetic
+D053,Hostel Zone,Boys Hostel Block A,Boys Hostel,Bicycle,Kiran,Printout Notes,2026-12-19,09:53,30,10:23,Completed,2026-12-19 10:20,-3,On time,Invented / Synthetic
+D117,Ramachandrapuram Town,Bus Stand Store,Classroom Block,Scooter,Manoj,Mobile Charger,2026-12-19,09:56,10,10:06,Completed,2026-12-19 10:06,0,On time,Invented / Synthetic
+D116,Hostel Zone,Admin Block,Canteen,Bicycle,Manoj,Notebook,2026-12-19,10:56,30,11:26,Completed,2026-12-19 11:28,2,On time,Invented / Synthetic
+D013,Ramachandrapuram Town,Station Road,Library,Scooter,Ravi,Project File,2026-12-19,12:23,15,12:38,Completed,2026-12-19 12:38,0,On time,Invented / Synthetic
+D016,Hostel Zone,Library Gate,Library,Bicycle,Arun,Biryani Parcel,2026-12-19,12:25,30,12:55,Completed,2026-12-19 13:15,20,Rider waited at gate,Invented / Synthetic
+D011,Hostel Zone,Admin Block,Classroom Block,Scooter,Priya,Biryani Parcel,2026-12-19,13:17,10,13:27,Completed,2026-12-19 13:24,-3,On time,Invented / Synthetic
+D004,Hostel Zone,Library Gate,Boys Hostel,Scooter,Manoj,Project File,2026-12-19,13:30,10,13:40,Completed,2026-12-19 13:52,12,Traffic near Bus Stand,Invented / Synthetic
+D060,Hostel Zone,Boys Hostel Block A,Girls Hostel,Scooter,Divya,Stationery Kit,2026-12-19,13:42,10,13:52,Completed,2026-12-19 13:52,0,On time,Invented / Synthetic
+D065,Ramachandrapuram Town,Main Road Shop,Boys Hostel,Bicycle,Manoj,Stationery Kit,2026-12-19,13:59,25,14:24,Completed,2026-12-19 14:29,5,On time,Invented / Synthetic
+D107,Hostel Zone,Boys Hostel Block A,Boys Hostel,Scooter,Kiran,Snacks,2026-12-19,14:01,25,14:26,Completed,2026-12-19 14:31,5,On time,Invented / Synthetic
+D090,Hostel Zone,College Canteen,Girls Hostel,Scooter,Divya,Stationery Kit,2026-12-19,14:06,25,14:31,Completed,2026-12-19 14:36,5,On time,Invented / Synthetic
+D105,Ramachandrapuram Town,Main Road Shop,Canteen,Bicycle,Divya,Snacks,2026-12-19,14:08,35,14:43,Completed,2026-12-19 14:40,-3,On time,Invented / Synthetic
+D062,Hostel Zone,College Canteen,Classroom Block,Scooter,Arun,Medicine,2026-12-19,14:52,25,15:17,Cancelled,,,Rider vehicle puncture,Invented / Synthetic
+D094,Ramachandrapuram Town,Market Street,Classroom Block,Bicycle,Priya,Biryani Parcel,2026-12-19,15:14,30,15:44,Unfinished,,,Customer not answering phone,Invented / Synthetic
+D085,Hostel Zone,Admin Block,Canteen,Scooter,Priya,Stationery Kit,2026-12-19,15:47,10,15:57,Unfinished,,,"Gate closed, waiting",Invented / Synthetic
+D036,Hostel Zone,College Canteen,Girls Hostel,Scooter,Manoj,Notebook,2026-12-19,15:49,20,16:09,Cancelled,,,Customer cancelled order,Invented / Synthetic
+D113,Ramachandrapuram Town,Main Road Shop,Library,Bicycle,Kiran,Snacks,2026-12-19,15:50,20,16:10,Completed,2026-12-19 16:30,20,Traffic near Bus Stand,Invented / Synthetic
+D099,Ramachandrapuram Town,Bus Stand Store,Canteen,Scooter,Arun,Printout Notes,2026-12-19,15:57,20,16:17,Completed,2026-12-19 16:19,2,On time,Invented / Synthetic
+D044,Ramachandrapuram Town,Market Street,Girls Hostel,Bicycle,Arun,Lunch Box,2026-12-19,16:55,20,17:15,Completed,2026-12-19 17:12,-3,On time,Invented / Synthetic
+D048,Hostel Zone,Library Gate,Library,Scooter,Ravi,Project File,2026-12-19,16:57,25,17:22,Completed,2026-12-19 17:27,5,On time,Invented / Synthetic
+D070,Hostel Zone,College Canteen,Canteen,Scooter,Suresh,Printout Notes,2026-12-19,17:01,20,17:21,Completed,2026-12-19 17:23,2,On time,Invented / Synthetic
+D045,Hostel Zone,Library Gate,Girls Hostel,Scooter,Arun,Stationery Kit,2026-12-19,17:36,25,18:01,Unfinished,,,"Gate closed, waiting",Invented / Synthetic
+D026,Ramachandrapuram Town,College Gate Shop,Girls Hostel,Scooter,Manoj,Snacks,2026-12-19,17:55,20,18:15,Cancelled,,,Customer cancelled order,Invented / Synthetic

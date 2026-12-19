@@ -1,0 +1,133 @@
+estimate_id,delivery_id,original_row_id,estimate_number,estimate_made_at,estimate_value,estimate_unit,expected_delivery_time,message_source,reason_for_estimate
+EST-001,D018,ROW-001,1,2026-12-15 09:32,30,minutes,2026-12-15 10:02,Asha at pickup,First estimate given to customer
+EST-002,D005,ROW-002,1,2026-12-15 09:46,25,minutes,2026-12-15 10:11,Asha at pickup,First estimate given to customer
+EST-003,D010,ROW-003,1,2026-12-15 09:48,10,minutes,2026-12-15 09:58,Asha at pickup,First estimate given to customer
+EST-004,D020,ROW-004,1,2026-12-15 10:02,35,minutes,2026-12-15 10:37,Asha at pickup,First estimate given to customer
+EST-005,D014,ROW-005,1,2026-12-15 10:54,20,minutes,2026-12-15 11:14,Asha at pickup,First estimate given to customer
+EST-006,D029,ROW-006,1,2026-12-15 11:17,20,minutes,2026-12-15 11:37,Asha at pickup,First estimate given to customer
+EST-007,D077,ROW-007,1,2026-12-15 12:12,20,minutes,2026-12-15 12:32,Asha at pickup,First estimate given to customer
+EST-008,D098,ROW-008,1,2026-12-15 13:00,25,minutes,2026-12-15 13:25,Asha at pickup,First estimate given to customer
+EST-009,D087,ROW-009,1,2026-12-15 14:32,20,minutes,2026-12-15 14:52,Asha at pickup,First estimate given to customer
+EST-010,D017,ROW-010,1,2026-12-15 14:46,20,minutes,2026-12-15 15:06,Asha at pickup,First estimate given to customer
+EST-011,D049,ROW-011,1,2026-12-15 15:00,20,minutes,2026-12-15 15:20,Asha at pickup,First estimate given to customer
+EST-012,D110,ROW-012,1,2026-12-15 16:00,20,minutes,2026-12-15 16:20,Asha at pickup,First estimate given to customer
+EST-013,D057,ROW-013,1,2026-12-15 16:23,20,minutes,2026-12-15 16:43,Asha at pickup,First estimate given to customer
+EST-014,D097,ROW-014,1,2026-12-15 16:55,30,minutes,2026-12-15 17:25,Asha at pickup,First estimate given to customer
+EST-015,D038,ROW-015,1,2026-12-15 17:52,15,minutes,2026-12-15 18:07,Asha at pickup,First estimate given to customer
+EST-016,D103,ROW-016,1,2026-12-16 09:15,30,minutes,2026-12-16 09:45,Asha at pickup,First estimate given to customer
+EST-017,D079,ROW-017,1,2026-12-16 10:56,35,minutes,2026-12-16 11:31,Asha at pickup,First estimate given to customer
+EST-018,D063,ROW-018,1,2026-12-16 11:03,15,minutes,2026-12-16 11:18,Asha at pickup,First estimate given to customer
+EST-019,D063,ROW-018,2,2026-12-16 11:13,25,minutes,2026-12-16 11:38,Rider update,Rain
+EST-020,D054,ROW-019,1,2026-12-16 11:09,35,minutes,2026-12-16 11:44,Asha at pickup,First estimate given to customer
+EST-021,D054,ROW-019,2,2026-12-16 11:19,37,minutes,2026-12-16 11:56,Rider update,Rain
+EST-022,D067,ROW-020,1,2026-12-16 11:32,30,minutes,2026-12-16 12:02,Asha at pickup,First estimate given to customer
+EST-023,D022,ROW-021,1,2026-12-16 11:50,35,minutes,2026-12-16 12:25,Asha at pickup,First estimate given to customer
+EST-024,D088,ROW-022,1,2026-12-16 11:59,20,minutes,2026-12-16 12:19,Asha at pickup,First estimate given to customer
+EST-025,D095,ROW-023,1,2026-12-16 12:51,35,minutes,2026-12-16 13:26,Asha at pickup,First estimate given to customer
+EST-026,D002,ROW-024,1,2026-12-16 12:58,20,minutes,2026-12-16 13:18,Asha at pickup,First estimate given to customer
+EST-027,D002,ROW-024,2,2026-12-16 13:08,30,minutes,2026-12-16 13:38,Rider update,Wrong hostel block
+EST-028,D009,ROW-025,1,2026-12-16 13:12,20,minutes,2026-12-16 13:32,Asha at pickup,First estimate given to customer
+EST-029,D031,ROW-026,1,2026-12-16 13:28,15,minutes,2026-12-16 13:43,Asha at pickup,First estimate given to customer
+EST-030,D031,ROW-026,2,2026-12-16 13:38,17,minutes,2026-12-16 13:55,Rider update,Wrong hostel block
+EST-031,D030,ROW-027,1,2026-12-16 13:30,25,minutes,2026-12-16 13:55,Asha at pickup,First estimate given to customer
+EST-032,D069,ROW-028,1,2026-12-16 13:30,20,minutes,2026-12-16 13:50,Asha at pickup,First estimate given to customer
+EST-033,D086,ROW-029,1,2026-12-16 13:54,25,minutes,2026-12-16 14:19,Asha at pickup,First estimate given to customer
+EST-034,D064,ROW-030,1,2026-12-16 14:03,25,minutes,2026-12-16 14:28,Asha at pickup,First estimate given to customer
+EST-035,D042,ROW-031,1,2026-12-16 14:17,25,minutes,2026-12-16 14:42,Asha at pickup,First estimate given to customer
+EST-036,D006,ROW-032,1,2026-12-16 15:19,20,minutes,2026-12-16 15:39,Asha at pickup,First estimate given to customer
+EST-037,D025,ROW-033,1,2026-12-16 15:53,20,minutes,2026-12-16 16:13,Asha at pickup,First estimate given to customer
+EST-038,D104,ROW-034,1,2026-12-16 16:11,20,minutes,2026-12-16 16:31,Asha at pickup,First estimate given to customer
+EST-039,D012,ROW-035,1,2026-12-16 16:44,10,minutes,2026-12-16 16:54,Asha at pickup,First estimate given to customer
+EST-040,D052,ROW-036,1,2026-12-16 16:45,20,minutes,2026-12-16 17:05,Asha at pickup,First estimate given to customer
+EST-041,D019,ROW-037,1,2026-12-16 17:04,25,minutes,2026-12-16 17:29,Asha at pickup,First estimate given to customer
+EST-042,D111,ROW-038,1,2026-12-16 17:13,25,minutes,2026-12-16 17:38,Asha at pickup,First estimate given to customer
+EST-043,D041,ROW-039,1,2026-12-16 17:43,25,minutes,2026-12-16 18:08,Asha at pickup,First estimate given to customer
+EST-044,D059,ROW-040,1,2026-12-17 09:29,25,minutes,2026-12-17 09:54,Asha at pickup,First estimate given to customer
+EST-045,D024,ROW-041,1,2026-12-17 09:58,20,minutes,2026-12-17 10:18,Asha at pickup,First estimate given to customer
+EST-046,D024,ROW-041,2,2026-12-17 10:08,22,minutes,2026-12-17 10:30,Rider update,Rain
+EST-047,D028,ROW-042,1,2026-12-17 10:10,25,minutes,2026-12-17 10:35,Asha at pickup,First estimate given to customer
+EST-048,D047,ROW-043,1,2026-12-17 10:22,15,minutes,2026-12-17 10:37,Asha at pickup,First estimate given to customer
+EST-049,D055,ROW-044,1,2026-12-17 10:50,20,minutes,2026-12-17 11:10,Asha at pickup,First estimate given to customer
+EST-050,D056,ROW-045,1,2026-12-17 11:03,20,minutes,2026-12-17 11:23,Asha at pickup,First estimate given to customer
+EST-051,D032,ROW-046,1,2026-12-17 11:31,35,minutes,2026-12-17 12:06,Asha at pickup,First estimate given to customer
+EST-052,D102,ROW-047,1,2026-12-17 11:31,20,minutes,2026-12-17 11:51,Asha at pickup,First estimate given to customer
+EST-053,D114,ROW-048,1,2026-12-17 11:41,20,minutes,2026-12-17 12:01,Asha at pickup,First estimate given to customer
+EST-054,D066,ROW-049,1,2026-12-17 12:08,10,minutes,2026-12-17 12:18,Asha at pickup,First estimate given to customer
+EST-055,D092,ROW-050,1,2026-12-17 12:55,20,minutes,2026-12-17 13:15,Asha at pickup,First estimate given to customer
+EST-056,D101,ROW-051,1,2026-12-17 13:09,25,minutes,2026-12-17 13:34,Asha at pickup,First estimate given to customer
+EST-057,D001,ROW-052,1,2026-12-17 13:10,25,minutes,2026-12-17 13:35,Asha at pickup,First estimate given to customer
+EST-058,D003,ROW-053,1,2026-12-17 13:44,15,minutes,2026-12-17 13:59,Asha at pickup,First estimate given to customer
+EST-059,D035,ROW-054,1,2026-12-17 14:12,15,minutes,2026-12-17 14:27,Asha at pickup,First estimate given to customer
+EST-060,D035,ROW-054,2,2026-12-17 14:22,25,minutes,2026-12-17 14:47,Rider update,Rain
+EST-061,D037,ROW-055,1,2026-12-17 14:21,25,minutes,2026-12-17 14:46,Asha at pickup,First estimate given to customer
+EST-062,D037,ROW-055,2,2026-12-17 14:31,27,minutes,2026-12-17 14:58,Rider update,Traffic near Bus Stand
+EST-063,D082,ROW-056,1,2026-12-17 14:40,25,minutes,2026-12-17 15:05,Asha at pickup,First estimate given to customer
+EST-064,D100,ROW-057,1,2026-12-17 15:07,20,minutes,2026-12-17 15:27,Asha at pickup,First estimate given to customer
+EST-065,D008,ROW-058,1,2026-12-17 15:50,30,minutes,2026-12-17 16:20,Asha at pickup,First estimate given to customer
+EST-066,D008,ROW-058,2,2026-12-17 16:00,32,minutes,2026-12-17 16:32,Rider update,Rider waited at gate
+EST-067,D033,ROW-059,1,2026-12-17 15:56,25,minutes,2026-12-17 16:21,Asha at pickup,First estimate given to customer
+EST-068,D023,ROW-060,1,2026-12-17 16:45,20,minutes,2026-12-17 17:05,Asha at pickup,First estimate given to customer
+EST-069,D023,ROW-060,2,2026-12-17 16:55,30,minutes,2026-12-17 17:25,Rider update,Wrong hostel block
+EST-070,D083,ROW-061,1,2026-12-17 17:04,35,minutes,2026-12-17 17:39,Asha at pickup,First estimate given to customer
+EST-071,D083,ROW-061,2,2026-12-17 17:14,45,minutes,2026-12-17 17:59,Rider update,Rain
+EST-072,D081,ROW-062,1,2026-12-17 17:39,20,minutes,2026-12-17 17:59,Asha at pickup,First estimate given to customer
+EST-073,D046,ROW-063,1,2026-12-17 17:53,35,minutes,2026-12-17 18:28,Asha at pickup,First estimate given to customer
+EST-074,D119,ROW-064,1,2026-12-18 09:19,35,minutes,2026-12-18 09:54,Asha at pickup,First estimate given to customer
+EST-075,D120,ROW-065,1,2026-12-18 09:21,30,minutes,2026-12-18 09:51,Asha at pickup,First estimate given to customer
+EST-076,D120,ROW-065,2,2026-12-18 09:31,32,minutes,2026-12-18 10:03,Rider update,Wrong hostel block
+EST-077,D093,ROW-066,1,2026-12-18 09:34,20,minutes,2026-12-18 09:54,Asha at pickup,First estimate given to customer
+EST-078,D109,ROW-067,1,2026-12-18 10:08,20,minutes,2026-12-18 10:28,Asha at pickup,First estimate given to customer
+EST-079,D015,ROW-068,1,2026-12-18 10:10,25,minutes,2026-12-18 10:35,Asha at pickup,First estimate given to customer
+EST-080,D106,ROW-069,1,2026-12-18 10:15,10,minutes,2026-12-18 10:25,Asha at pickup,First estimate given to customer
+EST-081,D076,ROW-070,1,2026-12-18 10:30,30,minutes,2026-12-18 11:00,Asha at pickup,First estimate given to customer
+EST-082,D084,ROW-071,1,2026-12-18 10:42,35,minutes,2026-12-18 11:17,Asha at pickup,First estimate given to customer
+EST-083,D071,ROW-072,1,2026-12-18 10:57,25,minutes,2026-12-18 11:22,Asha at pickup,First estimate given to customer
+EST-084,D072,ROW-073,1,2026-12-18 11:07,25,minutes,2026-12-18 11:32,Asha at pickup,First estimate given to customer
+EST-085,D072,ROW-073,2,2026-12-18 11:17,35,minutes,2026-12-18 11:52,Rider update,Wrong hostel block
+EST-086,D021,ROW-074,1,2026-12-18 12:07,30,minutes,2026-12-18 12:37,Asha at pickup,First estimate given to customer
+EST-087,D043,ROW-075,1,2026-12-18 12:19,25,minutes,2026-12-18 12:44,Asha at pickup,First estimate given to customer
+EST-088,D034,ROW-076,1,2026-12-18 13:14,20,minutes,2026-12-18 13:34,Asha at pickup,First estimate given to customer
+EST-089,D089,ROW-077,1,2026-12-18 13:20,35,minutes,2026-12-18 13:55,Asha at pickup,First estimate given to customer
+EST-090,D027,ROW-078,1,2026-12-18 14:23,10,minutes,2026-12-18 14:33,Asha at pickup,First estimate given to customer
+EST-091,D073,ROW-079,1,2026-12-18 14:30,30,minutes,2026-12-18 15:00,Asha at pickup,First estimate given to customer
+EST-092,D039,ROW-080,1,2026-12-18 14:34,25,minutes,2026-12-18 14:59,Asha at pickup,First estimate given to customer
+EST-093,D075,ROW-081,1,2026-12-18 14:41,20,minutes,2026-12-18 15:01,Asha at pickup,First estimate given to customer
+EST-094,D108,ROW-082,1,2026-12-18 14:47,35,minutes,2026-12-18 15:22,Asha at pickup,First estimate given to customer
+EST-095,D091,ROW-083,1,2026-12-18 15:07,30,minutes,2026-12-18 15:37,Asha at pickup,First estimate given to customer
+EST-096,D096,ROW-084,1,2026-12-18 15:17,30,minutes,2026-12-18 15:47,Asha at pickup,First estimate given to customer
+EST-097,D007,ROW-085,1,2026-12-18 15:28,30,minutes,2026-12-18 15:58,Asha at pickup,First estimate given to customer
+EST-098,D118,ROW-086,1,2026-12-18 16:20,25,minutes,2026-12-18 16:45,Asha at pickup,First estimate given to customer
+EST-099,D058,ROW-087,1,2026-12-18 16:26,20,minutes,2026-12-18 16:46,Asha at pickup,First estimate given to customer
+EST-100,D068,ROW-088,1,2026-12-18 16:33,20,minutes,2026-12-18 16:53,Asha at pickup,First estimate given to customer
+EST-101,D061,ROW-089,1,2026-12-18 16:38,10,minutes,2026-12-18 16:48,Asha at pickup,First estimate given to customer
+EST-102,D080,ROW-090,1,2026-12-18 17:03,15,minutes,2026-12-18 17:18,Asha at pickup,First estimate given to customer
+EST-103,D078,ROW-091,1,2026-12-18 17:16,10,minutes,2026-12-18 17:26,Asha at pickup,First estimate given to customer
+EST-104,D050,ROW-092,1,2026-12-18 17:17,10,minutes,2026-12-18 17:27,Asha at pickup,First estimate given to customer
+EST-105,D074,ROW-093,1,2026-12-18 17:51,35,minutes,2026-12-18 18:26,Asha at pickup,First estimate given to customer
+EST-106,D040,ROW-094,1,2026-12-19 09:00,20,minutes,2026-12-19 09:20,Asha at pickup,First estimate given to customer
+EST-107,D112,ROW-095,1,2026-12-19 09:26,20,minutes,2026-12-19 09:46,Asha at pickup,First estimate given to customer
+EST-108,D051,ROW-096,1,2026-12-19 09:27,10,minutes,2026-12-19 09:37,Asha at pickup,First estimate given to customer
+EST-109,D115,ROW-097,1,2026-12-19 09:50,20,minutes,2026-12-19 10:10,Asha at pickup,First estimate given to customer
+EST-110,D053,ROW-098,1,2026-12-19 09:53,30,minutes,2026-12-19 10:23,Asha at pickup,First estimate given to customer
+EST-111,D117,ROW-099,1,2026-12-19 09:56,10,minutes,2026-12-19 10:06,Asha at pickup,First estimate given to customer
+EST-112,D116,ROW-100,1,2026-12-19 10:56,30,minutes,2026-12-19 11:26,Asha at pickup,First estimate given to customer
+EST-113,D013,ROW-101,1,2026-12-19 12:23,15,minutes,2026-12-19 12:38,Asha at pickup,First estimate given to customer
+EST-114,D016,ROW-102,1,2026-12-19 12:25,30,minutes,2026-12-19 12:55,Asha at pickup,First estimate given to customer
+EST-115,D011,ROW-103,1,2026-12-19 13:17,10,minutes,2026-12-19 13:27,Asha at pickup,First estimate given to customer
+EST-116,D004,ROW-104,1,2026-12-19 13:30,10,minutes,2026-12-19 13:40,Asha at pickup,First estimate given to customer
+EST-117,D060,ROW-105,1,2026-12-19 13:42,10,minutes,2026-12-19 13:52,Asha at pickup,First estimate given to customer
+EST-118,D065,ROW-106,1,2026-12-19 13:59,25,minutes,2026-12-19 14:24,Asha at pickup,First estimate given to customer
+EST-119,D107,ROW-107,1,2026-12-19 14:01,25,minutes,2026-12-19 14:26,Asha at pickup,First estimate given to customer
+EST-120,D090,ROW-108,1,2026-12-19 14:06,25,minutes,2026-12-19 14:31,Asha at pickup,First estimate given to customer
+EST-121,D105,ROW-109,1,2026-12-19 14:08,35,minutes,2026-12-19 14:43,Asha at pickup,First estimate given to customer
+EST-122,D062,ROW-110,1,2026-12-19 14:52,25,minutes,2026-12-19 15:17,Asha at pickup,First estimate given to customer
+EST-123,D094,ROW-111,1,2026-12-19 15:14,30,minutes,2026-12-19 15:44,Asha at pickup,First estimate given to customer
+EST-124,D085,ROW-112,1,2026-12-19 15:47,10,minutes,2026-12-19 15:57,Asha at pickup,First estimate given to customer
+EST-125,D036,ROW-113,1,2026-12-19 15:49,20,minutes,2026-12-19 16:09,Asha at pickup,First estimate given to customer
+EST-126,D113,ROW-114,1,2026-12-19 15:50,20,minutes,2026-12-19 16:10,Asha at pickup,First estimate given to customer
+EST-127,D099,ROW-115,1,2026-12-19 15:57,20,minutes,2026-12-19 16:17,Asha at pickup,First estimate given to customer
+EST-128,D044,ROW-116,1,2026-12-19 16:55,20,minutes,2026-12-19 17:15,Asha at pickup,First estimate given to customer
+EST-129,D048,ROW-117,1,2026-12-19 16:57,25,minutes,2026-12-19 17:22,Asha at pickup,First estimate given to customer
+EST-130,D070,ROW-118,1,2026-12-19 17:01,20,minutes,2026-12-19 17:21,Asha at pickup,First estimate given to customer
+EST-131,D045,ROW-119,1,2026-12-19 17:36,25,minutes,2026-12-19 18:01,Asha at pickup,First estimate given to customer
+EST-132,D026,ROW-120,1,2026-12-19 17:55,20,minutes,2026-12-19 18:15,Asha at pickup,First estimate given to customer
